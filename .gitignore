@@ -1,0 +1,16 @@
+outputs/
+logs/
+results/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.npy
+*.npz
+*.log
+*.json
+*.csv
+*.txt
+.DS_Store
+.vscode/
+.claude/
